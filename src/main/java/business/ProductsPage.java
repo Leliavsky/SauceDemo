@@ -17,9 +17,11 @@ public class ProductsPage {
     private static final String EXPECTED_LINKS_FILE_PATH = "src/test/resources/expected_names.txt";
 
     private SelenideElement pageTitle = $("div.inventory_list");
+    private SelenideElement cartIcon = $("div.shopping_cart_container");
+    private SelenideElement menuButton = $(".bm-burger-button"); // кнопка меню
+    private SelenideElement logoutLink = $("#logout_sidebar_link");
     private ElementsCollection addToCartButtons = $$x("//button[contains(@class,'btn_inventory')]");
     private ElementsCollection itemNames = $$("div.inventory_item_name");
-    private SelenideElement cartIcon = $("div.shopping_cart_container");
 
     public void shouldBeVisible() {
         pageTitle.shouldBe(Condition.visible);
@@ -33,6 +35,16 @@ public class ProductsPage {
     public ProductsPage openCart() {
         cartIcon.click();
         return this;
+    }
+
+    public ProductsPage openMenu() {
+        menuButton.click();
+        return this;
+    }
+
+    public LoginPage clickLogout() {
+        logoutLink.click();
+        return new LoginPage();
     }
 
     public void verifyItemNames() throws IOException {

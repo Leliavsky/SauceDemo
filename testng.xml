@@ -6,6 +6,7 @@
     <test name="UI Tests">
         <classes>
             <class name="ui.LoginTest"/>
+            <class name="ui.LogoutTest"/>
             <class name="ui.CheckoutTest"/>
             <class name="ui.ProductsTest"/>
             <class name="ui.CartTest"/>
