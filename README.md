@@ -43,8 +43,7 @@ Installation & Setup
 
 ### Clone Repo:
 
-git clone <your-repo-url>
-cd <project-folder>
+git clone https://github.com/Leliavsky/SauceDemo.git
 
 ### Install Dependencies:
 
