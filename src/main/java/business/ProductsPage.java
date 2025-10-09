@@ -60,7 +60,7 @@ public class ProductsPage {
         for (SelenideElement item : itemNames) {
             String itemNameText = item.getText();
             if (!expectedNames.contains(itemNameText)) {
-                throw new AssertionError("Unexpected item name text: " + itemNameText);  // Залишив, бо не Selenide-ассерт, але можна на softAsserts
+                throw new AssertionError("Unexpected item name text: " + itemNameText);
             }
             expectedNames.remove(itemNameText);
         }

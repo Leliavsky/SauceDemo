@@ -47,9 +47,7 @@ public class BaseApiTest {
                 .then()
                 .statusCode(STATUS_OK);
 
-        bodyMatchers.forEach((path, matcher) -> {
-            get(endpoint).then().body(path, matcher);
-        });
+        bodyMatchers.forEach((path, matcher) -> get(endpoint).then().body(path, matcher));
     }
 
     @Step("Validate POST response for endpoint: {endpoint} with body matchers")
