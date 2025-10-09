@@ -19,13 +19,13 @@ public class LoginPage {
 
     @Step("Enter email: {email}")
     public LoginPage enterEmail(String email) {
-        emailInput.shouldBe(Condition.visible).setValue(email);  // Змінив на setValue
+        emailInput.shouldBe(Condition.visible).setValue(email);
         return this;
     }
 
     @Step("Enter password: {password}")
     public LoginPage enterPassword(String password) {
-        passwordInput.shouldBe(Condition.visible).setValue(password);  // Змінив на setValue
+        passwordInput.shouldBe(Condition.visible).setValue(password);
         return this;
     }
 
