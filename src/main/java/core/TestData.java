@@ -16,8 +16,24 @@ public class TestData {
     public static final String WRONG_PASSWORD = "wrong_password";
     public static final String LOCKED_USER = "locked_out_user";
 
+    // --- Login error messages ---
     public static final String INVALID_CREDENTIALS_ERROR =
             "Epic sadface: Username and password do not match any user in this service";
     public static final String LOCKED_CREDENTIALS_ERROR =
             "Epic sadface: Sorry, this user has been locked out.";
+
+    // --- API test data ---
+    public static final String BASE_URI = "https://reqres.in/api";
+    public static final String API_KEY = "reqres-free-v1";
+
+    // Endpoints
+    public static final String USERS_ENDPOINT = "/users";
+
+    // Test data for POST
+    public static final String USER_NAME = "morpheus";
+    public static final String USER_JOB = "leader";
+
+    // Expected status codes
+    public static final int STATUS_OK = 200;
+    public static final int STATUS_CREATED = 201;
 }

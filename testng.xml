@@ -1,8 +1,10 @@
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
-<suite name="Test Suite">
+<suite name="Full Test Suite">
     <listeners>
         <listener class-name="core.AllureListener"/>
     </listeners>
+
+    <!-- UI Tests -->
     <test name="UI Tests">
         <classes>
             <class name="ui.LoginTest"/>
@@ -10,6 +12,13 @@
             <class name="ui.CheckoutTest"/>
             <class name="ui.ProductsTest"/>
             <class name="ui.CartTest"/>
+        </classes>
+    </test>
+
+    <!-- API Tests -->
+    <test name="API Tests">
+        <classes>
+            <class name="api.ApiTest"/>
         </classes>
     </test>
 </suite>
