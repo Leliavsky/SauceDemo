@@ -50,7 +50,7 @@ public class ProductsPage {
     @Step("Click logout")
     public LoginPage clickLogout() {
         logoutLink.click();
-        return page(LoginPage.class);  // Змінив на Selenide.page для pattern
+        return page(LoginPage.class);
     }
 
     @Step("Verify all item names match expected list from file")
